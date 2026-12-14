@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "app.imageviewer"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "app.imageviewer"
