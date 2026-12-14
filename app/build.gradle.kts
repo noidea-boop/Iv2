@@ -44,8 +44,7 @@ dependencies {
     implementation("androidx.compose.material3:material3:1.5.0")
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.navigation:navigation-compose:2.10.2")
-    implementation("androidx.appcompat:appcompat:1.7.1")
-    implementation("androidx.compose.material:material-icons-extended:1.7.8")
+    implementation("androidx.appcompat:appcompat:1.8.0")
 
     implementation("io.coil-kt.coil3:coil-compose:3.6.3")
     implementation("net.engawapg.lib:zoomable:2.17.0")
